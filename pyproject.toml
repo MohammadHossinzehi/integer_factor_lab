@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "factorlab"
+version = "1.0.0"
+description = "Integer factorisation from first principles: rho, p-1, ECM, MPQS and BPSW in pure Python"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mohammad Hossinzehi" }]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+factorlab = "factorlab.__main__:main"
+
+[tool.setuptools]
+packages = ["factorlab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
